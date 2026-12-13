@@ -1,0 +1,12 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'com.alpha.c2'
+    compileSdk 33
+    defaultConfig {
+        applicationId "com.alpha.c2"
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+}
